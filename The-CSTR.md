@@ -1,3 +1,0 @@
-# Continuous Stir Tank Reactor (CSTR)
-The CSTR is governed by the equation [Accumulation] = [Mass inflow] - [Mass outflow] + [Generation] or dn/dt = φ_m0 - φ_m + r_A * V.
-The [Accumulation] term details how the total mass in the system fluctuates over time, if the inflow is greater than outflow, the accumulation will be positive and total mass will increase over time, if inflow < outflow then accumulation will be negative and total mass will decrease over time.
