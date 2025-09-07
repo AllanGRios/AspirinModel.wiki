@@ -28,7 +28,8 @@ A material balance on AS shows us:
 
 >  `FAS = r_AS * V_CSTR`
 
-This gives us the molar flow rate (mol/hr) of Aspirin produced by the reactor which is controlled by two sliders, one for temperature (K), the other for Inlet volumetric flow of SA (L/hr), under constant pressure, these allow us to see how the reaction is affected by temperature and by changing concentrations. To work out Aspirin was produced an expression had to be made where
+This gives us the molar flow rate (mol/hr) of Aspirin produced by the reactor which is controlled by two sliders, one for temperature (K), the other for Inlet volumetric flow of SA (L/hr), under constant pressure, these allow us to see how the reaction is affected by temperature and by changing concentrations. 
+The reaction being modelled in this project under these conditions made it difficult to find literature values for Ahrrenius Constant (A) and Activation Energy (Ea), therefore a generic `Ea = 40,000 J/mol` [3] was assumed according to a range of activation energies for esterification reactions under H2SO4 acid catalyst. The value of A was then worked out by observing that the maximum amount of Aspirin in moles that could be produced is equal to the amount of moles of the limiting reagent (SA)
 
 
 
@@ -40,3 +41,5 @@ This gives us the molar flow rate (mol/hr) of Aspirin produced by the reactor wh
 [1] - 7. Solen, K.A.; Harb, J. Introduction to Chemical Engineering: Tools for Today and Tomorrow, 5th Edition; 5th ed.; Wiley Global Education, 2010; pp. 141–153; ISBN 9781118139745.
 
 [2] - 6. Cunningham, B. Simulating an Ideal Stirred Tank Reactor System Available online: https://www.comsol.com/blogs/simulating-an-ideal-stirred-tank-reactor-system (accessed on 7 September 2025).
+
+[3] - 8. Nandiwale, K.Y.; Niphadkar, P.S.; Deshpande, S.S.; Bokade, V.V. Esterification of Renewable Levulinic Acid to Ethyl Levulinate Biodiesel Catalyzed by Highly Active and Reusable Desilicated H-ZSM-5. Journal of Chemical Technology & Biotechnology 2013, 89, 1507–1515, doi:https://doi.org/10.1002/jctb.4228 (accessed on 7 September 2025).
