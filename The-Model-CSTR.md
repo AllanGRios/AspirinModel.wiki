@@ -1,6 +1,10 @@
-# Continuous Stir Tank Reactor
+# Continuous Stir Tank Reactor [1]
 
 A Continuous Stir Tank Reactor (CSTR) is a cylindrical tank reactor with inflow and outflow pipes aswell as a stirrer which constantly mixes the reaction mixture such that the concentrations are constant everywhere in the entire volume or as close to constant as possible. As with any reactor system, a mass balance must be done to begin to calculate all the desired values. For a mass balance it is important to always keep in mind **Mass In = Mass Out** (as long as it is not a nuclear reaction where mass can be converted to energy).
+
+> <img width="325" height="382" alt="image" src="https://github.com/user-attachments/assets/39d44566-2925-4dfe-aac0-4791f9289c73" />
+
+> _Figure 1 - Annotated CSTR components according to [2]_
 
 # Project Model CSTR
 
@@ -24,5 +28,15 @@ A material balance on AS shows us:
 
 >  `FAS = r_AS * V_CSTR`
 
+This gives us the molar flow rate (mol/hr) of Aspirin produced by the reactor which is controlled by two sliders, one for temperature (K), the other for Inlet volumetric flow of SA (L/hr), under constant pressure, these allow us to see how the reaction is affected by temperature and by changing concentrations. To work out Aspirin was produced an expression had to be made where
 
-The model is controlled by two sliders, one for temperature (K), the other for Inlet volumetric flow of SA (L/hr), under constant pressure, these allow us to see how the reaction is affected by temperature and by changing concentrations.
+
+
+***
+
+
+# Citations
+
+[1] - 7. Solen, K.A.; Harb, J. Introduction to Chemical Engineering: Tools for Today and Tomorrow, 5th Edition; 5th ed.; Wiley Global Education, 2010; pp. 141–153; ISBN 9781118139745.
+
+[2] - 6. Cunningham, B. Simulating an Ideal Stirred Tank Reactor System Available online: https://www.comsol.com/blogs/simulating-an-ideal-stirred-tank-reactor-system (accessed on 7 September 2025).
