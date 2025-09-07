@@ -31,6 +31,18 @@ A material balance on AS shows us:
 This gives us the molar flow rate (mol/hr) of Aspirin produced by the reactor which is controlled by two sliders, one for temperature (K), the other for Inlet volumetric flow of SA (L/hr), under constant pressure, these allow us to see how the reaction is affected by temperature and by changing concentrations. 
 The reaction being modelled in this project under these conditions made it difficult to find literature values for Ahrrenius Constant (A) and Activation Energy (Ea), therefore a generic `Ea = 40,000 J/mol` [3] was assumed according to a range of activation energies for esterification reactions under H2SO4 acid catalyst. The value of A was then worked out by observing that the maximum amount of Aspirin in moles that could be produced is equal to the amount of moles of the limiting reagent (SA) or less, therefore `x <= 5212.858 mol/hr` at maximum inflow of SA.
 
+>  `FAS = r_AS * V_CSTR   |   max(FAS) = 5212.858`
+
+>  `FAS = A * exp(-Ea/RT) * CAA * CSA * V_CSTR`
+
+>  `A = FAS / (exp(-Ea/RT) * CAA * CSA * V_CSTR`
+
+>  `CAA = 6611.813 / 5000 = 1.3224 (mol/L) |  CSA = 5212.858 / 5000 = 1.0426 (mol/L)`
+
+>  `A = 5212.858 / (exp(-40000/8.31 * 411) * 1.3224 * 1.0426 * 5000)`
+
+>  `A = 92245.3032 L/(mol * hr)`
+
 
 
 ***
