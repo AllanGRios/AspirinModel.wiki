@@ -43,6 +43,11 @@ The reaction being modelled in this project under these conditions made it diffi
 
 >  `A = 92245.3032 L/(mol * hr)`
 
+As the model must be able to predict output at a range of temperature, to make the process reflect more realistic scenarios, the decomposition curves for the reaction mixture must be taken into account. It is logical to observe that once the temperature has approached the lowest decomposition temperature of a reagent then the reaction would proceed as if that is the limiting reagent.
+
+> <img width="1133" height="194" alt="image" src="https://github.com/user-attachments/assets/32e716cd-7603-46fd-b009-3d7d4859de92" />
+
+Acetic anhydride has the lowest decomposition temperature therefore the decomposition curve was centered around 412K
 
 
 ***
