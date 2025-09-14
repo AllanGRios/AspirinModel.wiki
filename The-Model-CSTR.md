@@ -31,13 +31,13 @@ A material balance on AS shows us:
 This gives us the molar flow rate (mol/hr) of Aspirin produced by the reactor which is controlled by two sliders, one for temperature (K), the other for Inlet volumetric flow of SA (L/hr), under constant pressure, these allow us to see how the reaction is affected by temperature and by changing concentrations. 
 The reaction being modelled in this project under these conditions made it difficult to find literature values for Ahrrenius Constant (A) and Activation Energy (Ea), therefore a generic `Ea = 40,000 J/mol` [3] was assumed according to a range of activation energies for esterification reactions under H2SO4 acid catalyst. The value of A was then worked out by observing that the maximum amount of Aspirin in moles that could be produced is equal to the amount of moles of the limiting reagent (SA) or less, therefore `x <= 5212.858 mol/hr` at maximum inflow of SA.
 
->  `FAS = r_AS * V_CSTR   |   max(FAS) = 5212.858`
+>  `F_AS = r_AS * V_CSTR   |   max(F_AS) = 5212.858`
 
->  `FAS = A * exp(-Ea/RT) * CAA * CSA * V_CSTR`
+>  `F_AS = A * exp(-Ea/RT) * C_AA * C_SA * V_CSTR`
 
->  `A = FAS / (exp(-Ea/RT) * CAA * CSA * V_CSTR`
+>  `A = F_AS / (exp(-Ea/RT) * C_AA * C_SA * V_CSTR`
 
->  `CAA = 6611.813 / 5000 = 1.3224 (mol/L) |  CSA = 5212.858 / 5000 = 1.0426 (mol/L)`
+>  `C_AA = 6611.813 / 5000 = 1.3224 (mol/L) |  C_SA = 5212.858 / 5000 = 1.0426 (mol/L)`
 
 >  `A = 5212.858 / (exp(-40000/8.31 * 411) * 1.3224 * 1.0426 * 5000)`
 
@@ -47,7 +47,12 @@ As the model must be able to predict output at a range of temperature, to make t
 
 > <img width="1133" height="194" alt="image" src="https://github.com/user-attachments/assets/32e716cd-7603-46fd-b009-3d7d4859de92" />
 
-Acetic anhydride has the lowest decomposition temperature therefore the decomposition curve was centered around 412K
+Acetic anhydride has the lowest decomposition temperature therefore the decomposition curve was centered around 412K and the equation used was:
+
+>  `F_AA = F_AA0 / (1 + exp(T - 412))`
+
+> <img width="747" height="461" alt="image" src="https://github.com/user-attachments/assets/1ead8e0f-8f20-427c-9538-fdeaadd2b500" />
+
 
 
 ***
