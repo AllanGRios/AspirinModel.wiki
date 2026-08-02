@@ -8,7 +8,7 @@
 ***
 
 ## Project Scope
-> The model must be able to visualize data of physical quantities on graphs including Maxwell-Boltzman Distribution, Operating Costs, CSTR Conversion and Time extinction coefficient. Additionally it should be able to take sample FTIR and HNMR data and convert it into a standard spectrum for analytical use. The scope is subject to change to increase the accuracy akin to real world simulations. The model won't consider non-steady state conditions, non idealized reactors or recycle streams and is limited to material flows surrounding the Reactor stage only.
+> The model must be able to visualize data of physical quantities on graphs including Maxwell-Boltzman Distribution, Operating Costs, CSTR Conversion and Time extinction coefficient. The model won't consider non-steady state conditions, non idealized reactors or recycle streams and is limited to material flows surrounding the Reactor stage only.
 
 ***
 ## Project Limitations
